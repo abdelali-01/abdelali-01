@@ -1,37 +1,59 @@
-# 💫 About Me:
-Full-Stack Web Developer .<br>Passionate about scalable systems, clean architecture, and backend development.<br>Currently building real-world projects and preparing for a Software Engineer career.
+<div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
+  <img src="assets/signature-light.svg" width="100%" alt="Abdelali, with a branch line running through the letters: AliOS, Showroom213 and Nutio">
+</picture>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abdelalideveloper) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abdelalideveloper1@gmail.com) 
+# From idea to launch.
 
-# 💻 Tech Stack:
+**AI & software builder, based in Algeria.**<br>
+I design, build and deploy web and mobile products, and I keep them running after launch.
 
-**Languages**
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) 
+<a href="https://www.abdelalidev.com/en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img src="assets/link-website-light.svg" height="36" alt="Website"></picture></a>
+<a href="https://linkedin.com/in/abdelalideveloper"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>
+<a href="https://www.instagram.com/abdelalidev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-instagram-dark.svg"><img src="assets/link-instagram-light.svg" height="36" alt="Instagram"></picture></a>
+<a href="mailto:aribi.abdelali.dev@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" height="36" alt="Email"></picture></a>
 
-**Backend**
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=flat&logo=nestjs&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) 
+</div>
 
-**Frontend**
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)  ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) 
+<br>
 
-**Databases & Cache**
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=flat&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white)
+<a href="https://github.com/abdelali-01/AliOS">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/alios-dark.svg">
+  <img src="assets/alios-light.svg" width="100%" alt="Bugs, TODOs and bad commits collapse into AliOS, the open-source workspace for freelancers">
+</picture>
+</a>
 
-**Tools**
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat&logo=Prisma&logoColor=white)
+**AliOS is my open-source workspace for freelancers and small studios.** Leads, clients, projects and invoices in one place, and you can connect Claude or ChatGPT to work inside it. Use it hosted, or run it on your own server.
 
+[**See the code**](https://github.com/abdelali-01/AliOS) · [Try it](https://alios.abdelalidev.com) · [Contribute](https://github.com/abdelali-01/AliOS/blob/HEAD/CONTRIBUTING.md)
 
-# 📊 GitHub Stats:
-![](https://nirzak-streak-stats.vercel.app/?user=abdelali-01&theme=blueberry&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=abdelali-01&theme=blueberry&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+<br>
 
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.showroom213.com/en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/showroom213-dark.svg"><img src="assets/showroom213-light.svg" width="100%" alt="Showroom213 website"></picture></a>
 
-## 📫 Contact
+**[Showroom213](https://www.showroom213.com/en)**<br>
+SaaS for car dealerships: stock, leads, orders and invoices.
+</td>
+<td width="50%" valign="top">
+<a href="https://veraxiom3d.com/en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/veraxiom3d-dark.svg"><img src="assets/veraxiom3d-light.svg" width="100%" alt="Veraxiom3D website"></picture></a>
 
-- LinkedIn: [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abdelalideveloper)
-- Email: [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abdelalideveloper1@gmail.com)
+**[Veraxiom3D](https://veraxiom3d.com/en)**<br>
+3D printing store: upload a model, see the price instantly.
+</td>
+</tr>
+</table>
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Built with** TypeScript, React, Next.js, Node.js, NestJS, Express, PostgreSQL, MySQL, MongoDB, Redis and Prisma.
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg">
+  <img src="assets/graph-light.svg" width="100%" alt="My GitHub contributions rearranging themselves to spell Abdelali">
+</picture>
